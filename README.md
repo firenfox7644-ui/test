@@ -1,2 +1,7 @@
-please find the attached xlsx file, it contains two tabs for the first tab RFP-Analytics (Functional) Indigo ratings are assigned to each 4 vendors, but the problem is that if we have given Partially complaint (PC) the comments mentioned in the associated columns with respective headings from the collumn M to P are not matching with the statement share, you are requested to re-analyse the comments and update the corrected comments for example if PC is given it must be justified with comments, rather it described as meeting the expectation. 
-kindly go through each ratings assigned and comments shared are share the corrections
+Please help me to fill the Note for approval with the inforamtion dervied from the attached files. the format of the NFA is stated below; Subject
+Final Price, Terms, Contract Period etc.
+Preface & Key Points
+Participating Vendors 
+ Vendor Justification
+Commercials
+Recommendation on which approval is being sought 
